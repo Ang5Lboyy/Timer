@@ -1,0 +1,39 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.timer {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 10px;
+  border: none;
+  border-radius: 8px;
+  background: #a3c4f3;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #90b6ee;
+}
+
+button:active {
+  transform: scale(0.97);
+}
